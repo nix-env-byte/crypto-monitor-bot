@@ -1,0 +1,9 @@
+.git
+.env
+venv/
+**/venv/
+**/__pycache__/
+*.db
+*.db-*
+data/
+monitor_bot/
